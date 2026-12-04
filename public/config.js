@@ -1,2 +1,4 @@
-// Solo clave pública (publishable o anon). Nunca service_role ni contraseña.
-window.CASA_CONFIG = { url: "", key: "" };
+window.CASA_CONFIG = {
+  url: "https://ixeijqpihkpiqlkjmwmc.supabase.co",
+  key: "sb_publishable_R6vKKaG8Ia6iTvnwKyVduw_x0DGEG5dA"
+};
